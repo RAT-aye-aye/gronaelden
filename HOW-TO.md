@@ -107,4 +107,9 @@ Every page keeps a visible line in the footer (or header) saying that this is a
 fake religion made for laughs, and that the person who runs the site is an
 active, believing member of The Church of Jesus Christ of Latter-day Saints.
 Visible text, not a comment, not tiny grey text nobody reads. It is in the
-footer of all three pages right now — keep it there when you edit.
+footer of every page right now — keep it there when you edit.
+
+Next to it is the official line: **MetaQuePig and ChooChooCReW are the only
+official founders, and gronaelden.com is the only official website.** Other
+pages about Gröna Elden are not false, just not official. The full wording
+lives on the disclaimer page, `disclaimer/index.html`.

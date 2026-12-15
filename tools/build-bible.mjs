@@ -366,6 +366,7 @@ const html = `<!DOCTYPE html>
     line-height: 1.7;
   }
   .disclaimer b { color: #9aa2b4; font-weight: 600; }
+  .finis .official { margin: 10px auto 0; color: #6f7688; font-size: 10.5px; }
 
   @media print {
     body { background: #fff; color: #111; font-size: 11pt; }
@@ -403,6 +404,7 @@ ${book.colophon ? `    <p class="colophon">${esc(book.colophon)}</p>\n` : ''}
     <div class="finis">
       <p><b>This is a fake religion, made for laughs.</b> The person who runs this site is
       a believing member of The Church of Jesus Christ of Latter-day Saints.</p>
+      <p class="official">gronaelden.com is the only official site. Official founders: MetaQuePig and ChooChooCReW. · <a href="../disclaimer/">Disclaimer</a></p>
       <p><a href="../">← Back to gronaelden.com</a></p>
     </div>
   </main>

@@ -15,7 +15,16 @@
     <loc>https://gronaelden.com/share/</loc>
     <changefreq>weekly</changefreq>
     <image:image>
+      <image:loc>https://gronaelden.com/share/media/BabyGrona.png</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://gronaelden.com/share/media/BigGrona.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gronaelden.com/share/media/BrotatoGrona.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gronaelden.com/share/media/CatGrona.png</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://gronaelden.com/share/media/Chaosgrona.png</image:loc>
@@ -27,6 +36,15 @@
       <image:loc>https://gronaelden.com/share/media/Emojigrona.png</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://gronaelden.com/share/media/FlyingGrona.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gronaelden.com/share/media/FullGronaElden.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gronaelden.com/share/media/Grona-c137.png</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://gronaelden.com/share/media/GronaAndHisCousin.png</image:loc>
     </image:image>
     <image:image>
@@ -36,10 +54,49 @@
       <image:loc>https://gronaelden.com/share/media/GronaCowboy.png</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://gronaelden.com/share/media/GronaEldenAddMe.gif</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gronaelden.com/share/media/GronaEldenAndFriend.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gronaelden.com/share/media/GronaEldenBackflip.gif</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gronaelden.com/share/media/GronaEldenFortnite.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gronaelden.com/share/media/GronaEldenTounge.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gronaelden.com/share/media/GronaEldenWalk.gif</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://gronaelden.com/share/media/GronaMilk.png</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://gronaelden.com/share/media/GronaMoutain.png</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://gronaelden.com/share/media/GronaReadingGrona.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gronaelden.com/share/media/GronaSunflower.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gronaelden.com/share/media/GronaTenna.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gronaelden.com/share/media/GronaVSAntigrona.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gronaelden.com/share/media/Gronaeldekkisskiss.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gronaelden.com/share/media/Gronaeldenbeatup.gif</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gronaelden.com/share/media/HulkGrona.png</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://gronaelden.com/share/media/Idkwhathtisisgrona.png</image:loc>
@@ -54,6 +111,9 @@
       <image:loc>https://gronaelden.com/share/media/MurrayGrona.png</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://gronaelden.com/share/media/Nakedmangrona.png</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://gronaelden.com/share/media/PigGrona.png</image:loc>
     </image:image>
     <image:image>
@@ -61,6 +121,9 @@
     </image:image>
     <image:image>
       <image:loc>https://gronaelden.com/share/media/Rainbowgrona.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gronaelden.com/share/media/SpookyGrona.png</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://gronaelden.com/share/media/TheSecondComing.png</image:loc>
@@ -123,9 +186,6 @@
       <image:loc>https://gronaelden.com/share/media/grona-elden-tongue.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://gronaelden.com/share/media/justrandomshit.png</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://gronaelden.com/share/media/the-photograph.jpg</image:loc>
     </image:image>
   </url>
@@ -139,5 +199,9 @@
   <url>
     <loc>https://gronaelden.com/watch/</loc>
     <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://gronaelden.com/disclaimer/</loc>
+    <changefreq>monthly</changefreq>
   </url>
 </urlset>

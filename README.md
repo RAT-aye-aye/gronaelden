@@ -16,11 +16,18 @@ Gronest: <https://gronaelden.com>. Static, served by GitHub Pages.
   `i.ytimg.com`, the player is `youtube-nocookie.com`, and **nothing is
   requested from YouTube until a frame is tapped.**
 
+- `disclaimer/` — the fine print: the fake-religion notice, who runs the site,
+  the official founders, and why this is the only official website. The short
+  version is in the footer of every page with a link to it.
+
 Every page carries the same footer note: **this is a fake religion, made for
 laughs, and the person who runs the site is a believing member of The Church of
-Jesus Christ of Latter-day Saints.** Keep it on every page — it is the one thing
-that keeps the joke from being mistaken for a real movement, and
-`tools/test-seo.js` / `tools/test-share.js` fail if it goes missing.
+Jesus Christ of Latter-day Saints** — plus one line naming **MetaQuePig and
+ChooChooCReW as the only official founders** and **gronaelden.com as the only
+official site**. Keep both on every page; they are the one thing that keeps the
+joke from being mistaken for a real movement. The rule is manual: check the
+footer when you edit a page. Other Gröna Elden pages elsewhere are not false,
+just not official.
 
 ## Handing it off
 
