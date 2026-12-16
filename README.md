@@ -26,8 +26,8 @@ Jesus Christ of Latter-day Saints** — plus one line naming **MetaQuePig and
 ChooChooCReW as the only official founders** and **gronaelden.com as the only
 official site**. Keep both on every page; they are the one thing that keeps the
 joke from being mistaken for a real movement. The rule is manual: check the
-footer when you edit a page. Other Gröna Elden pages elsewhere are not false,
-just not official.
+footer when you edit a page. Any other Gröna Elden site is **false unless it
+says exactly what this one says** — that is the wording on the disclaimer page.
 
 ## Handing it off
 

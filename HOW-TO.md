@@ -110,6 +110,6 @@ Visible text, not a comment, not tiny grey text nobody reads. It is in the
 footer of every page right now — keep it there when you edit.
 
 Next to it is the official line: **MetaQuePig and ChooChooCReW are the only
-official founders, and gronaelden.com is the only official website.** Other
-pages about Gröna Elden are not false, just not official. The full wording
-lives on the disclaimer page, `disclaimer/index.html`.
+official founders, and gronaelden.com is the only official website.** Every
+other site about Gröna Elden is false unless it says exactly what this one
+says. The full wording lives on the disclaimer page, `disclaimer/index.html`.
