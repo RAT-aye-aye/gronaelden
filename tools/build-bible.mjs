@@ -133,22 +133,22 @@ const html = `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#05070a">
-<title>${esc(titleCase(book.title))} — Gröna Elden</title>
-<meta name="description" content="${esc(book.subtitles.join('. '))}. The complete scripture.">
+<title>${esc(titleCase(book.title))} (The Book of Gronest) — Gröna Elden (Grona Elden)</title>
+<meta name="description" content="${esc(book.subtitles.join('. '))}. The Book of Gronest — the complete scripture of Gröna Elden (Grona Elden). A fake religion, made for laughs.">
 <link rel="canonical" href="https://gronaelden.com/Bible/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta property="og:type" content="book">
 <meta property="og:site_name" content="gronaelden">
-<meta property="og:title" content="${esc(titleCase(book.title))}">
-<meta property="og:description" content="${esc(book.subtitles.join('. '))}.">
+<meta property="og:title" content="${esc(titleCase(book.title))} (The Book of Gronest) — Gröna Elden (Grona Elden)">
+<meta property="og:description" content="${esc(book.subtitles.join('. '))}. A fake religion, made for laughs.">
 <meta property="og:url" content="https://gronaelden.com/Bible/">
 <meta property="og:image" content="https://gronaelden.com/bible.jpg">
 <meta property="og:image:width" content="1100">
 <meta property="og:image:height" content="1430">
-<meta property="og:image:alt" content="The Book of Gronest">
+<meta property="og:image:alt" content="The Book of Gronest — cover of the scripture of Gröna Elden">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="${esc(titleCase(book.title))}">
-<meta name="twitter:description" content="${esc(book.subtitles.join('. '))}.">
+<meta name="twitter:title" content="${esc(titleCase(book.title))} (The Book of Gronest) — Gröna Elden (Grona Elden)">
+<meta name="twitter:description" content="${esc(book.subtitles.join('. '))}. A fake religion, made for laughs.">
 <meta name="twitter:image" content="https://gronaelden.com/bible.jpg">
 <style>
   :root {

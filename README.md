@@ -1,10 +1,17 @@
 # gronaelden.com
 
-The homepage is the portrait, one button into the archive, and the Book of
-Gronest: <https://gronaelden.com>. Static, served by GitHub Pages.
+The homepage is the portrait, the buttons into the archive, the moving record
+and the Book of Gronest, the Grona Man game, and a short lore section for
+search: <https://gronaelden.com>. Static, served by GitHub Pages.
 
-- `index.html` — the apex. The photo, "The Archive" button → `share/`, and the
-  book cover → `Bible/`.
+- `index.html` — the apex. One `<h1>Gröna Elden</h1>`, the photo, "The
+  Archive" → `share/`, "The Moving Record" → `watch/`, the book cover →
+  `Bible/`, the game, and `<section class="lore">` — 250-ish words on Gröna
+  Elden / Grona Elden, green fire, the Book of Gronest, the founders, and why
+  this is the only official site. The title targets both spellings:
+  `Gröna Elden (Grona Elden) — The Only Official Website`. JSON-LD `WebSite`
+  node (alternateName "Grona Elden", founders MetaQuePig and ChooChooCReW)
+  sits in the head.
 - `photo.jpg` — the portrait (596×468), also the `og:image` for the apex and
   `/share/`, so every link preview shows him.
 - `bible.jpg` — the book cover (1100×1430).

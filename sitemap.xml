@@ -3,7 +3,8 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://gronaelden.com/</loc>
-    <changefreq>yearly</changefreq>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
     <image:image>
       <image:loc>https://gronaelden.com/photo.jpg</image:loc>
     </image:image>
@@ -13,6 +14,7 @@
   </url>
   <url>
     <loc>https://gronaelden.com/share/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <image:image>
       <image:loc>https://gronaelden.com/share/media/BabyGrona.png</image:loc>
@@ -191,6 +193,7 @@
   </url>
   <url>
     <loc>https://gronaelden.com/Bible/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <image:image>
       <image:loc>https://gronaelden.com/bible.jpg</image:loc>
@@ -198,10 +201,17 @@
   </url>
   <url>
     <loc>https://gronaelden.com/watch/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://gronaelden.com/disclaimer/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://gronaelden.com/scroller/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
   </url>
 </urlset>

@@ -32,6 +32,7 @@ ok('sitemap lists the apex', locs.indexOf('https://gronaelden.com/') !== -1);
 ok('sitemap lists the archive', locs.indexOf('https://gronaelden.com/share/') !== -1);
 ok('sitemap lists the moving record', locs.indexOf('https://gronaelden.com/watch/') !== -1, locs);
 ok('sitemap lists the disclaimer', locs.indexOf('https://gronaelden.com/disclaimer/') !== -1, locs);
+ok('sitemap lists the scroller', locs.indexOf('https://gronaelden.com/scroller/') !== -1, locs);
 
 const imageLocs = [...sitemap.matchAll(/<image:loc>([^<]+)<\/image:loc>/g)].map((m) => m[1]);
 const media = fs
@@ -71,7 +72,7 @@ ok('archive is indexable', /name="robots" content="index[^"]*"/.test(share) && !
 ok('archive allows large image previews', /max-image-preview:large/.test(share));
 ok('archive has a canonical url',
   /rel="canonical" href="https:\/\/gronaelden\.com\/share\/"/.test(share));
-ok('archive has a real title', /<title>G\.E\. Archive — Gröna Elden<\/title>/.test(share));
+ok('archive has a real title', share.indexOf('<title>G.E. Archive — Gröna Elden (Grona Elden)</title>') !== -1);
 ok('archive has a description',
   /name="description" content="The G\.E\. Archive/.test(share));
 const ogImage = (share.match(/property="og:image" content="([^"]+)"/) || [])[1] || '';
@@ -83,7 +84,22 @@ ok('archive has a twitter card', /name="twitter:card" content="summary_large_ima
 
 /* ---------- apex ---------- */
 ok('apex is not blocked from indexing', !/name="robots"[^>]*noindex/.test(apex));
-ok('apex still has a title', /<title>Gröna Elden<\/title>/.test(apex));
+ok('apex title is the SEO headline',
+  apex.indexOf('<title>Gröna Elden (Grona Elden) — The Only Official Website</title>') !== -1);
+const apexDesc = (apex.match(/name="description" content="([^"]+)"/) || [])[1] || '';
+ok('apex description names both spellings', /Gröna Elden/.test(apexDesc) && /Grona Elden/.test(apexDesc), apexDesc);
+ok('apex description names the archive and the Book of Gronest', /archive/i.test(apexDesc) && /Book of Gronest/.test(apexDesc), apexDesc);
+ok('apex description says it is the only official site', /(only|sole) official/i.test(apexDesc), apexDesc);
+ok('apex has exactly one h1', (apex.match(/<h1[\s>]/g) || []).length === 1);
+ok('apex h1 is Gröna Elden', /<h1>Gröna Elden<\/h1>/.test(apex));
+ok('apex uses h2 for main sections', (apex.match(/<h2[\s>]/g) || []).length >= 4);
+ok('apex has the lore section', /<section class="lore"/.test(apex) && /green fire/i.test(apex));
+ok('the lore uses both spellings', (apex.match(/Grona Elden/g) || []).length >= 3);
+ok('apex credits the founders', /MetaQuePig/.test(apex) && /ChooChooCReW/.test(apex));
+ok('apex has WebSite structured data', /application\/ld\+json/.test(apex) && /"@type": "WebSite"/.test(apex));
+const apexImgs = [...apex.matchAll(/<img[^>]*>/g)].map((m) => m[0]);
+ok('every image on the apex has alt text', apexImgs.every((t) => /alt="[^"]+"/.test(t)), apexImgs);
+ok('apex loads nothing over http', !/http:\/\//.test(apex));
 ok('apex shows the photo', /<img[^>]+src="photo\.jpg"/.test(apex));
 ok('apex links to the archive', /href="share\/"/.test(apex));
 ok('apex shows the book', /<img[^>]+src="bible\.jpg"/.test(apex));
@@ -109,7 +125,7 @@ ok('the description says it is a joke too', /A fake religion, made for laughs/.t
 const bible = read('Bible/index.html');
 const source = read('Bible/scriptures.txt');
 
-ok('bible has a real title', /<title>The Gröna Scriptures — Gröna Elden<\/title>/.test(bible));
+ok('bible has a real title', bible.indexOf('<title>The Gröna Scriptures (The Book of Gronest) — Gröna Elden (Grona Elden)</title>') !== -1);
 ok('bible has a canonical url',
   /rel="canonical" href="https:\/\/gronaelden\.com\/Bible\/"/.test(bible));
 ok('bible is indexable now that it has the text',

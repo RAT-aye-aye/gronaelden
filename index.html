@@ -5,22 +5,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#05070a">
 <meta name="google-site-verification" content="25RXT3I-x2giVaqn8cqhA5cGt9yCPx8T1grUVd-vNJs">
-<title>Gröna Elden</title>
-<meta name="description" content="Gröna Elden — the archive of photographs and animated evidence, video in motion, and the Book of Gronest. A fake religion, made for laughs.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<title>Gröna Elden (Grona Elden) — The Only Official Website</title>
+<meta name="description" content="Gröna Elden (Grona Elden) — green fire, the Book of Gronest, the archive and The Moving Record. gronaelden.com is the sole official website. A fake religion, made for laughs.">
 <link rel="canonical" href="https://gronaelden.com/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="gronaelden">
-<meta property="og:title" content="Gröna Elden">
-<meta property="og:description" content="Gröna Elden — the archive, the moving record, and the Book of Gronest. A fake religion, made for laughs.">
+<meta property="og:site_name" content="Gröna Elden">
+<meta property="og:title" content="Gröna Elden (Grona Elden) — The Only Official Website">
+<meta property="og:description" content="Green fire, a fake religion made for laughs: the lore, the Book of Gronest, the archive and The Moving Record of Gröna Elden (Grona Elden). The sole official site.">
 <meta property="og:url" content="https://gronaelden.com/">
 <meta property="og:image" content="https://gronaelden.com/photo.jpg">
 <meta property="og:image:width" content="596">
 <meta property="og:image:height" content="468">
-<meta property="og:image:alt" content="Gröna Elden">
+<meta property="og:image:alt" content="Portrait of Gröna Elden — grey hair, dark coat and spectacles">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Gröna Elden">
-<meta name="twitter:description" content="Gröna Elden — the archive, the moving record, and the Book of Gronest. A fake religion, made for laughs.">
+<meta name="twitter:title" content="Gröna Elden (Grona Elden) — The Only Official Website">
+<meta name="twitter:description" content="Green fire, a fake religion made for laughs: the lore, the Book of Gronest, the archive and The Moving Record of Gröna Elden (Grona Elden).">
 <meta name="twitter:image" content="https://gronaelden.com/photo.jpg">
+<meta name="twitter:image:alt" content="Portrait of Gröna Elden">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Gröna Elden",
+  "alternateName": ["Grona Elden", "Gronaelden"],
+  "url": "https://gronaelden.com/",
+  "description": "The only official website of Gröna Elden (Grona Elden): green fire, the Book of Gronest, the archive and The Moving Record. A fake religion, made for laughs.",
+  "inLanguage": "en",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Gröna Elden",
+    "url": "https://gronaelden.com/",
+    "founder": [
+      { "@type": "Person", "name": "MetaQuePig" },
+      { "@type": "Person", "name": "ChooChooCReW" }
+    ]
+  }
+}
+</script>
 <style>
   :root {
     --bg: #05070a;
@@ -94,7 +116,7 @@
     transform: translateY(-1px);
     outline: none;
   }
-  .action strong { display: block; font-size: 15px; font-weight: 650; }
+  .action strong, .action h2 { display: block; margin: 0; font-size: 15px; font-weight: 650; }
   .action em { display: block; margin-top: 3px; font-size: 11.5px; font-style: normal; color: #9fc98f; }
   .action .arrow { font-size: 18px; color: var(--green); }
 
@@ -165,6 +187,39 @@
     footer { font-size: 10.5px; }
   }
 
+  /* ---------- The lore: indexable text, same dark room ---------- */
+  .lore {
+    width: 100%;
+    max-width: 580px;
+    margin-top: 10px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+    color: #b6bccb;
+    font-size: 13.5px;
+    line-height: 1.72;
+  }
+  .lore h2 {
+    margin: 0 0 14px;
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 650;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    text-align: center;
+  }
+  .lore h3 {
+    margin: 20px 0 6px;
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 650;
+    letter-spacing: .01em;
+  }
+  .lore p { margin: 0 0 10px; }
+  .lore b { color: var(--ink); font-weight: 600; }
+  .lore a { color: #9fc98f; text-decoration: none; border-bottom: 1px solid rgba(125, 191, 99, .35); }
+  .lore a:hover, .lore a:focus-visible { color: var(--green); border-color: var(--green); outline: none; }
+  .lore .em { color: var(--muted); font-style: italic; }
+
   /* ---------- Game overlay ---------- */
   #game {
     position: fixed; inset: 0; z-index: 50;
@@ -223,11 +278,11 @@
     <p class="tag">Faith · Wisdom · Gronest</p>
   </header>
 
-  <img class="portrait" src="photo.jpg" alt="Gröna Elden">
+  <img class="portrait" src="photo.jpg" alt="Gröna Elden — grey-haired, bespectacled god of the Gröna Elden parody religion">
 
   <a class="action" href="share/">
     <div>
-      <strong>The Archive</strong>
+      <h2>The Archive</h2>
       <em>Photographs and animated evidence</em>
     </div>
     <span class="arrow" aria-hidden="true">→</span>
@@ -235,24 +290,39 @@
 
   <a class="action" href="watch/">
     <div>
-      <strong>The Moving Record</strong>
+      <h2>The Moving Record</h2>
       <em>Video evidence, in motion</em>
     </div>
     <span class="arrow" aria-hidden="true">→</span>
   </a>
 
   <a class="book" href="Bible/">
-    <img src="bible.jpg" alt="The Book of Gronest">
+    <img src="bible.jpg" alt="The Book of Gronest — cover of the scripture of Gröna Elden">
     <span class="label"><b>The Book of Gronest</b> · read it</span>
   </a>
 
   <a class="action play" href="#play" role="button" id="playbtn">
     <div>
-      <strong>Grona Man</strong>
+      <h2>Grona Man</h2>
       <em>Click to play</em>
     </div>
     <span class="arrow" aria-hidden="true">→</span>
   </a>
+
+  <section class="lore" id="lore" aria-labelledby="lore-title">
+    <h2 id="lore-title">About Gröna Elden — The Lore</h2>
+
+    <p><b>Gröna Elden</b> — usually typed <b>Grona Elden</b> when a keyboard has no ö — is the god of this world in a fake religion made for laughs. The name is Swedish for <b>green fire</b>: <i>gröna</i>, green, and <i>elden</i>, the fire. He is an old man with grey hair, a dark coat and spectacles that catch a light that was not there yet.</p>
+
+    <h3>The making, the teachings, and the falling away</h3>
+    <p>In <a href="Bible/">The Book of Gronest</a> — the Gröna Scriptures — Gröna Elden makes the light, the stars, the ass that answered back, and finally people who could ask questions and would not stop. His one gift is agency: <span class="em">“Thou hast no need to do any of it to be loved… Thou mayest choose.”</span> The teachings on pre-mortal life, the covenant and the sealing, continuing prophets, the priesthood, ordinances for the dead, tithing, the Word of Wisdom, missionary work and degrees of glory are all kept there. So is the falling away, when the keepers turned counsel into a debt and the house emptied, and the god was left on a low wall with the ass. <span class="em">And there was none beside Him.</span></p>
+
+    <h3>The archive and the moving record</h3>
+    <p>Everything else is evidence. <a href="share/">The Archive</a> holds the photographs and animated GIFs; <a href="watch/">The Moving Record</a> holds the video; and this page holds <b>Grona Man</b>, a small game with one objective: death to Antigrona. <a href="disclaimer/">The disclaimer</a> says plainly what this is.</p>
+
+    <h3>The only official website</h3>
+    <p><b>gronaelden.com is the only official website</b> of Gröna Elden (Grona Elden), founded by <b>MetaQuePig</b> and <b>ChooChooCReW</b>. Other Gröna Elden pages elsewhere are false unless they say exactly the same as this site — there is one record, and copies drift.</p>
+  </section>
 
   <footer>
     <p class="disclaimer"><b>This is a fake religion, made for laughs.</b>
